@@ -1,0 +1,14 @@
+tensorflow==2.21.0
+keras==3.13.2
+streamlit==1.55.0
+streamlit-drawable-canvas==0.9.3
+pandas==2.3.3
+numpy==2.4.3
+opencv-python==4.13.0.92
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.8
+seaborn==0.13.2
+joblib==1.5.3
+pillow==12.1.1
+openpyxl==3.1.5
